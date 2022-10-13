@@ -23,6 +23,19 @@ mass = 3; % amu
 [ki, Ei, T] = beamprops(param, value, mass)
 ```
 
+#### Convert from energy to wavector
+
+The function `de2dk` converts a change in energy for a, specified incident energy, incident angle, and total scattering angle into a parallel momentum transfer.
+
+`E0` - incident energy (meV)  
+`dE` - energy change (meV)  
+`theta_i` - incident angle (degrees)  
+`theta_tot` - total scattering angle (degrees)  
+
+```MATLAB
+dk = de2dk(E0, dE, theta_i, theta_tot);
+```
+
 ### Scripts
 
 #### Physical constants
