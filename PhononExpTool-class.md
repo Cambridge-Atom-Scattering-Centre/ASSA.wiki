@@ -1,0 +1,1 @@
+This class contains a series of methods for analysing phonon data.
