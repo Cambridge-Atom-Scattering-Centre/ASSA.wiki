@@ -10,13 +10,16 @@ Atom Surface Scattering Analysis package primarily provides functions and method
 
 #### Beam parameters
 
-The function `beamprops` defines parameters for the He-3 beam according to one of:
- - the temperature of the gas behind the nozzle,
- - the energy of the beam,
- - or the magnitude of the wavevector of the beam.
+The function `beamprops` defines parameters for the He-3 beam according to one of the follow:
+ - the temperature of the gas behind the nozzle (`'temp'`), 
+ - the energy of the beam (`'energy'`),
+ - or the magnitude of the wavevector of the beam (`'wavevector'`).
 All three values are returned by the function.
 
 ```MATLAB
+param = 'temp';
+value = 37.5; % K
+mass = 3; % amu
 [ki, Ei, T] = beamprops(param, value, mass)
 ```
 
